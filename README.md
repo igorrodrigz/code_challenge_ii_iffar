@@ -29,7 +29,7 @@ Os participantes deverão analisar a estrutura dos dados disponíveis, identific
 | Etapa | Tempo |
 |---------|---------|
 | Planejamento da equipe | 15 minutos |
-| Liberação do uso de Inteligência Artificial | A partir de 21:10 |
+| Liberação do uso de Inteligência Artificial | A partir de 19:40 |
 | Tempo total para conclusão | 1h30min |
 
 ---
