@@ -98,6 +98,11 @@ Situações não previstas neste documento serão avaliadas pela organização d
 
 ---
 
+## 10. Brasil API
+
+- API recomendada
+- https://brasilapi.com.br/docs
+
 ## 🏁 Boa sorte!
 
 O objetivo principal deste desafio é promover aprendizado, raciocínio lógico, colaboração e contato com situações reais de migração e tratamento de dados.
